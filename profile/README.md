@@ -1,4 +1,4 @@
-# Carbon-Aware Computing
+# Cloud Forest
 
 **Carbon-Aware Systems · Cloud Scheduling · Sustainable Computing**
 
@@ -7,6 +7,24 @@
 This organization serves as a research workspace for developing algorithms and systems that reduce the carbon footprint of computing infrastructure.
 
 Our research focuses on carbon-aware computing, cloud workload scheduling, and resource optimization under dynamic and uncertain operating conditions. We investigate how computational workloads can be scheduled, allocated, and executed to reduce carbon emissions while satisfying performance and operational constraints.
+
+## Featured Research
+
+### CAFTM · IEEE CLOUD 2024
+
+**[Carbon-Aware and Fault-Tolerant Migration of Deep Learning Workloads in the Geo-Distributed Cloud](https://ieeexplore.ieee.org/abstract/document/10643899/)**
+
+Jeonghyeon Park, Daero Kim, Jiseon Kim, Jungkyu Han, and Sejin Chun
+
+2024 IEEE 17th International Conference on Cloud Computing (CLOUD)
+
+CAFTM studies the migration of deep learning workloads across geographically distributed cloud environments, combining explicit scheduling states, checkpoint-based migration, fault-tolerant control, and GPU frequency optimization.
+
+[Paper](https://ieeexplore.ieee.org/abstract/document/10643899/) · [Project](https://www.datasciencelabs.org/projects/CAFTM/) · [Code](https://github.com/datascience-labs/CAFTM)
+
+`Carbon-Aware Computing` `Workload Migration` `GPU Frequency Scaling` `Fault Tolerance`
+
+<!-- Add future featured publications above the latest entry. Keep titles, authors, venues, and public links consistent with the published record. -->
 
 ## Research Interests
 
@@ -41,7 +59,7 @@ Our research focuses on carbon-aware computing, cloud workload scheduling, and r
 
 Research activities are organized into independent projects supported by a shared knowledge foundation.
 
-Common research knowledge, literature, methodologies, and reusable assets are systematically maintained to support continuity across projects and facilitate future research.
+We maintain common research knowledge, literature, methodologies, and reusable assets to support continuity across projects and facilitate future research.
 
 Each research project maintains its own problem formulation, methodology, implementation, experimental evidence, and research outcomes.
 
@@ -49,21 +67,8 @@ Each research project maintains its own problem formulation, methodology, implem
 
 Advancing sustainable computing through carbon-aware algorithms, intelligent resource management, and theoretically grounded system optimization.
 
-## Featured Research
-
-### CAFTM | IEEE CLOUD 2024
-
-**[Carbon-Aware and Fault-Tolerant Migration of Deep Learning Workloads in the Geo-Distributed Cloud](https://ieeexplore.ieee.org/abstract/document/10643899/)**
-
-Jeonghyeon Park, Daero Kim, Jiseon Kim, Jungkyu Han, and Sejin Chun
-
-2024 IEEE 17th International Conference on Cloud Computing (CLOUD)
-
-Carbon-aware migration of deep learning workloads across geographically distributed cloud environments, incorporating dynamic workload migration, fault-tolerant control, and GPU frequency optimization.
-
-`Carbon-Aware Computing` `Workload Migration` `GPU Frequency Scaling` `Fault Tolerance`
-
 ## Contributors
 
-* Jeonghyeon Park
-    - [Github](https://github.com/jhparkland) || [Profile](https://www.datasciencelabs.org/team/jeonghyeon-park/) || [Google scholar](https://scholar.google.co.kr/citations?user=c2qs5OYAAAAJ&hl=ko) 
+**Jeonghyeon Park**  
+[GitHub](https://github.com/jhparkland) · [Profile](https://www.datasciencelabs.org/team/jeonghyeon-park/) · [Google Scholar](https://scholar.google.co.kr/citations?user=c2qs5OYAAAAJ&hl=ko)
+
