@@ -1,33 +1,53 @@
-# Welcome Cloud Forest
+# Carbon-Aware Computing
 
-The **dsl-cloudforest** organization is at the forefront of Cloud Computing research, specializing in sustainable practices with a strong emphasis on **Carbon-Aware Cloud Computing**. Our work focuses on optimizing cloud resource management through advanced techniques like workload scheduling, shifting, and migration to minimize environmental impact.
+**Carbon-Aware Systems · Cloud Scheduling · Sustainable Computing**
 
-## What is DSL
+## About
 
-The [Data Science Lab](https://www.datasciencelabs.org/) at Dong-A University aims to incorporate a knowledge graph into recommender systems. Our goal is to discover potential paths between users and items by exploring dynamic interlinks within an evolving knowledge graph. We apply various recommendation, analytics, and reasoning techniques to real-time processing of data streams and (quasi-)static datasets in areas such as air quality monitoring, smart energy monitoring, location intelligence, retail tech, carbon-aware-computing, massive online open courses, and more.
+This organization serves as a research workspace for developing algorithms and systems that reduce the carbon footprint of computing infrastructure.
 
-## Core Mission
+Our research focuses on carbon-aware computing, cloud workload scheduling, and resource optimization under dynamic and uncertain operating conditions. We investigate how computational workloads can be scheduled, allocated, and executed to reduce carbon emissions while satisfying performance and operational constraints.
 
-* **Pioneering Carbon-Aware Cloud Solutions:**
-    * We develop and implement strategies to reduce the carbon footprint of cloud operations, focusing on efficient resource allocation.
-    * Our research addresses the critical need for sustainable cloud computing practices in an increasingly digital world.
-* **Advanced Cloud Resource Management:**
-    * We delve into the intricacies of cloud computing, with specific expertise in:
-        * **Workload Scheduling:** Optimizing task distribution to leverage low-carbon energy sources.
-        * **Workload Shifting:** Dynamically relocating workloads to regions with higher renewable energy availability.
-        * **Workload Migration:** Developing strategies for efficient and environmentally responsible data and application migration.
-* **Research and Development Excellence:**
-    * Our organization is committed to cutting-edge research, delivering innovative solutions that enhance both performance and sustainability.
-    * We strive to contribute significantly to the evolution of environmentally responsible cloud technologies.
+## Research Interests
 
-<!-- ## Key Projects
+| Research Area | Focus |
+|---|---|
+| Carbon-Aware Computing | Carbon-efficient operation of computing systems |
+| Cloud Scheduling | Workload scheduling, placement, and resource allocation |
+| Spatiotemporal Optimization | Exploitation of spatial and temporal variations in carbon intensity |
+| Probabilistic Modeling | Uncertainty-aware modeling and decision-making |
+| Algorithm Design | Optimization, approximation, and learning-augmented algorithms |
+| Energy-Efficient Computing | Energy-aware resource management and execution |
+| Sustainable Computing | Sustainable computing infrastructure and systems |
 
-* **[CAFTM]:** [Concise and impactful description of the project, including how it pertains to scheduling, shifting, or migration]. [Project Link]
-* **[Project 2 Name]:** [Concise and impactful description of the project, including how it pertains to scheduling, shifting, or migration]. [Project Link]
-* **[Project 3 Name]:** [Concise and impactful description of the project, including how it pertains to scheduling, shifting, or migration]. [Project Link]
-* **Carbon-Aware Workload Orchestrator:** A system that intelligently schedules and shifts workloads based on real-time carbon intensity data.
-* **Sustainable Cloud Migration Framework:** A framework that provides tools and methodologies for minimizing the environmental impact of cloud migrations.
-!-->
+## Research Objectives
+
+- Develop carbon-aware scheduling and resource optimization algorithms.
+- Address uncertainty in carbon intensity, workload demand, and resource availability.
+- Balance carbon emissions, energy consumption, and computational performance.
+- Establish theoretical foundations through mathematical modeling and algorithmic analysis.
+- Validate proposed methods through reproducible experiments and real-world workload traces.
+
+## Research Principles
+
+- Problem-driven research
+- Mathematical rigor
+- Evidence-based decision-making
+- Experimental reproducibility
+- Transparent research documentation
+- Continuous knowledge accumulation
+
+## Research Ecosystem
+
+Research activities are organized into independent projects supported by a shared knowledge foundation.
+
+Common research knowledge, literature, methodologies, and reusable assets are systematically maintained to support continuity across projects and facilitate future research.
+
+Each research project maintains its own problem formulation, methodology, implementation, experimental evidence, and research outcomes.
+
+## Vision
+
+Advancing sustainable computing through carbon-aware algorithms, intelligent resource management, and theoretically grounded system optimization.
 
 ## Contributors
 
