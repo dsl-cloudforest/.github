@@ -32,8 +32,4 @@ The [Data Science Lab](https://www.datasciencelabs.org/) at Dong-A University ai
 ## Contributors
 
 * Jeonghyeon Park
-    - [Github](https://github.com/jhparkland) || [Profile](https://www.datasciencelabs.org/team/jeonghyeon-park/) || [Google scholar](https://scholar.google.co.kr/citations?user=fhlWqOYAAAAJ&hl=ko) 
-* Jaekyeong Kim
-    - [Github](https://github.com/JaeKyeong-Kim) || [Profile](https://www.datasciencelabs.org/team/jaekyeong-kim/)
-* Jiseong Na
-    - [Github](https://github.com/Jiseong02) || [Profile](https://www.datasciencelabs.org/team/jiseong-na/)
+    - [Github](https://github.com/jhparkland) || [Profile](https://www.datasciencelabs.org/team/jeonghyeon-park/) || [Google scholar](https://scholar.google.co.kr/citations?user=c2qs5OYAAAAJ&hl=ko) 
