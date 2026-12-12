@@ -49,6 +49,20 @@ Each research project maintains its own problem formulation, methodology, implem
 
 Advancing sustainable computing through carbon-aware algorithms, intelligent resource management, and theoretically grounded system optimization.
 
+## Featured Research
+
+### CAFTM | IEEE CLOUD 2024
+
+**[Carbon-Aware and Fault-Tolerant Migration of Deep Learning Workloads in the Geo-Distributed Cloud](https://ieeexplore.ieee.org/abstract/document/10643899/)**
+
+Jeonghyeon Park, Daero Kim, Jiseon Kim, Jungkyu Han, and Sejin Chun
+
+2024 IEEE 17th International Conference on Cloud Computing (CLOUD)
+
+Carbon-aware migration of deep learning workloads across geographically distributed cloud environments, incorporating dynamic workload migration, fault-tolerant control, and GPU frequency optimization.
+
+`Carbon-Aware Computing` `Workload Migration` `GPU Frequency Scaling` `Fault Tolerance`
+
 ## Contributors
 
 * Jeonghyeon Park
