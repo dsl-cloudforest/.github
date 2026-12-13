@@ -72,3 +72,4 @@ Advancing sustainable computing through carbon-aware algorithms, intelligent res
 **Jeonghyeon Park**  
 [GitHub](https://github.com/jhparkland) · [Profile](https://www.datasciencelabs.org/team/jeonghyeon-park/) · [Google Scholar](https://scholar.google.co.kr/citations?user=c2qs5OYAAAAJ&hl=ko)
 
+**Hyeon gi Lee**
